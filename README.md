@@ -1,6 +1,6 @@
 # HR Agents Library
 
-Free, practical resources for HR teams using AI. By **RAMKRISH** (MHRM · MCA · MSc Psychology · Agentic AI for HR Office · Founder, HRMindMap).
+Free, practical resources for HR teams using AI. By **RAMKRISH** (MHRM · MCA · MSc Psychology · Agentic AI for HR Office).
 
 Every resource follows one rule: **AI drafts, a person decides.**
 
