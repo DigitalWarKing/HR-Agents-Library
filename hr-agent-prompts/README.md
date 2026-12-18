@@ -2,7 +2,7 @@
 
 **Copy-paste prompts for the HR office. Works in ChatGPT, Gemini, Claude or Copilot.**
 
-By RAMKRISH · MHRM · MCA · MSc Psychology · Agentic AI for HR Office · Founder, HRMindMap  
+By RAMKRISH · MHRM · MCA · MSc Psychology · Agentic AI for HR Office  
 Version 1 · December 2026
 
 📄 [Download the PDF](HR_Agent_Prompt_Kit_RAMKRISH.pdf)
