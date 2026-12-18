@@ -2,7 +2,7 @@
 
 **Copy-paste prompts for the HR office. Works in ChatGPT, Gemini, Claude or Copilot.**
 
-By RAMKRISH · MHRM · MCA · MSc Psychology · Agentic AI for HR Office  
+By [RAMKRISH](https://www.linkedin.com/in/ramakrishnarams) · MHRM · MCA · MSc Psychology · Agentic AI for HR Office  
 Version 1 · December 2026
 
 📄 [Download the PDF](HR_Agent_Prompt_Kit_RAMKRISH.pdf)
@@ -372,4 +372,4 @@ From these anonymised exit interview notes, find the top themes. For each give h
 ---
 
 Free to use and share with credit. General information, not legal advice.
-© 2026 RAMKRISH. Licensed under CC BY 4.0.
+© 2026 RAMKRISH. Licensed under CC BY 4.0. · [Follow RAMKRISH on LinkedIn](https://www.linkedin.com/in/ramakrishnarams) · [Back to the HR Agents Library](../README.md)
